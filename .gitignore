@@ -1,0 +1,25 @@
+
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+
+# Build files
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Next.js
+.next/
+
+# Testing
+coverage/
+
+# System files
+.DS_Store
+Thumbs.db
