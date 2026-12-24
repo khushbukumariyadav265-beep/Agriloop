@@ -41,3 +41,7 @@ The platform aims to turn agricultural waste into valuable resources and make it
 ## Project Goal
 
 To connect farmers, businesses and service providers, reduce agricultural waste and encourage its conversion into useful resources.
+
+## Setup
+
+Coming soon. Installation and setup instructions will be added as the project development progresses.
